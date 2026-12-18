@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+.venv/
+
+# PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch Models
+*.pt
+*.pth
+*.ckpt
+
+# Datasets
+datasets/
+data/
+
+# Logs
+runs/
+logs/
+
+# Environment Variables
+.env
